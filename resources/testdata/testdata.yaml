@@ -1,5 +1,14 @@
-email: Ab.stopbus+1@gmail.com
-name: Tester
-surname: Testee
-phone_number: 0823456789
+# Valid data
+email: testuser@example.com
+name: Somchai
+surname: Jaidee
+phone_number: "0823456789"
 password: Password123
+
+# Negative / Boundary test data
+empty_value: ""
+invalid_email: asdasdasd
+short_phone: "081234567"          # 9 digits (boundary test: 1 digit too short)
+non_zero_phone: "1812345678"      # 10 digits, but doesn't start with 0
+weak_password: pass123            # 7 chars & no uppercase letter
+

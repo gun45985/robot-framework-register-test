@@ -11,5 +11,7 @@ Suite Teardown     Close Browser
 *** Test Cases ***
 As a user, I want to register success with valid credential
     Given user navigates to register page
-    When user regist to future skill with ${email} , ${name} , ${surname} , ${phone_number} and ${password}
+    When user fills and submits registration form with ${email} , ${name} , ${surname} , ${phone_number} and ${password}
     Then future skill should display home page and display message as "ระบบได้ส่งรหัส OTP ไปยังเบอร์โทรศัพท์"
+
+
